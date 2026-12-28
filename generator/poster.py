@@ -283,7 +283,7 @@ def numbers(user):
 
     langs = collections.Counter()
     for r in everything:
-        if r["name"] == "tests":  # one generated page, would drown out everything written by hand
+        if r["name"] == "molecular-digital-twin":  # one generated page, would drown out everything written by hand
             continue
         for e in r["languages"]["edges"]:
             langs[e["node"]["name"]] += e["size"]
