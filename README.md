@@ -6,5 +6,5 @@
 <a href="https://github.com/ridamaggarwal/fridge-to-recipe">Fridge to recipe</a> ·
 <a href="https://github.com/ridamaggarwal/Voice-Gesture-3D-Viewer">Voice and gesture viewer</a> ·
 <a href="https://github.com/ridamaggarwal/Multi-Clicker-Pro">Multi-Clicker Pro</a> ·
-<a href="https://ridamaggarwal.github.io/infotech/">India timeline</a>
+<a href="https://ridamaggarwal.github.io/viksit-bharat-timeline/">India timeline</a>
 </p>
